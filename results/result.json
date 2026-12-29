@@ -1,0 +1,17 @@
+{
+ "name": "vlm4_video_llava",
+ "group": "P4_VLM",
+ "stage": "S-infer",
+ "verdict": "fail",
+ "reason": "accuracy not above chance",
+ "metric": "accuracy (synthetic Sort-of-CLEVR, 200 questions)",
+ "value": 0.305,
+ "chance": 0.35,
+ "first10_loss": null,
+ "last10_loss": null,
+ "gpu_h": 0.067,
+ "gpu": "1",
+ "seed": 777,
+ "date": "2026-12-28 15:18",
+ "notes": "Video-LLaVA 7B (Lin et al. 2024), still images; weights LanguageBind/Video-LLaVA-7B-hf; shape 0.460, relation 0.150; parsable replies 200/200; peak VRAM 13.9 GiB; seed 777"
+}
